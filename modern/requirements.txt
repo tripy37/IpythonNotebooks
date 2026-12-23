@@ -1,0 +1,6 @@
+jupyter
+ipykernel
+nbformat
+# Optional: pure-Python ADB alternatives
+# adb-shell
+# ppadb
