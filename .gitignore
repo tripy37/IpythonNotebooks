@@ -1,0 +1,18 @@
+# Local tools (downloaded on demand, not committed)
+tools/
+*.img
+*.tar.gz
+
+# grokScripts
+grokScripts/
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+EOF
